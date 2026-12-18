@@ -132,7 +132,7 @@ temp_*.json
 *.log
 
 # Large model files
-dinov2/
+# dinov2/  # 允许上传 dinov2 源码目录
 *.bin
 *.safetensors
 
